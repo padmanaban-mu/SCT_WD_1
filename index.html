@@ -1,0 +1,783 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AUREL is a creative technology studio combining digital experiences, thoughtful design, and modern engineering.">
+  <meta name="theme-color" content="#F3EFE5">
+  <title>AUREL — Digital experiences, thoughtfully crafted.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..500&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link visually-hidden" href="#main-heading">Skip to main content</a>
+
+  <!-- Fixed Interactive Studio Header -->
+  <header class="site-header" id="site-header">
+    <div class="header-inner">
+      <a class="site-logo" href="#hero" aria-label="AUREL studio home">
+        <svg class="logo-mark" width="28" height="28" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+          <circle cx="14" cy="14" r="12.25" stroke="currentColor" stroke-width="1.5" />
+          <path d="M9.5 20L14 7.5L18.5 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+          <line x1="10.8" y1="16.2" x2="17.2" y2="16.2" stroke="#D47B50" stroke-width="1.6" stroke-linecap="round" />
+        </svg>
+        <span class="logo-text">AUREL</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary">
+        <button
+          class="menu-button"
+          type="button"
+          popovertarget="site-menu"
+          popovertargetaction="toggle"
+          aria-controls="site-menu"
+          aria-expanded="false"
+        >
+          <svg class="menu-icon menu-icon--open" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+          <svg class="menu-icon menu-icon--close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+            <line x1="6" y1="6" x2="18" y2="18" />
+            <line x1="18" y1="6" x2="6" y2="18" />
+          </svg>
+          <span class="menu-label">Menu</span>
+        </button>
+
+        <ul id="site-menu" class="site-menu" popover="auto">
+          <li><a class="nav-link" href="#studio">Studio</a></li>
+          <li><a class="nav-link" href="#services">Services</a></li>
+          <li><a class="nav-link" href="#work">Selected Work</a></li>
+          <li><a class="nav-link" href="#approach">Approach</a></li>
+          <li><a class="nav-link" href="#testimonials">Clients</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+          <li class="nav-cta-item">
+            <a class="btn btn--primary btn--nav" href="#contact" data-intent="partnership">Inquire</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" id="hero" tabindex="-1" aria-labelledby="main-heading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="eyebrow-rule" aria-hidden="true"></span>
+            Creative Technology Studio — Est. 2021
+          </p>
+          <h1 id="main-heading" class="hero-title" tabindex="-1">
+            Digital experiences, <em>thoughtfully crafted.</em>
+          </h1>
+          <p class="hero-description">
+            AUREL is a creative technology studio uniting editorial design, spatial interaction, and modern web engineering for cultural institutions and ambitious brands.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn--primary btn--lg" href="#work">
+              Explore Selected Work
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+            <a class="btn btn--secondary btn--lg" href="#contact" data-intent="experience">
+              Start a Conversation
+            </a>
+          </div>
+        </div>
+
+        <!-- Editorial Discipline Folio -->
+        <aside class="hero-folio" aria-label="AUREL creative practice showcase">
+          <div class="folio-header">
+            <span class="folio-index">Practice Index</span>
+            <span class="folio-edition">Edition 04</span>
+          </div>
+
+          <div class="folio-tabs" role="tablist" aria-label="Studio disciplines">
+            <button
+              class="folio-tab"
+              type="button"
+              role="tab"
+              id="folio-tab-1"
+              aria-selected="true"
+              aria-controls="folio-panel-1"
+            >
+              Experiences
+            </button>
+            <button
+              class="folio-tab"
+              type="button"
+              role="tab"
+              id="folio-tab-2"
+              aria-selected="false"
+              aria-controls="folio-panel-2"
+            >
+              Identity
+            </button>
+            <button
+              class="folio-tab"
+              type="button"
+              role="tab"
+              id="folio-tab-3"
+              aria-selected="false"
+              aria-controls="folio-panel-3"
+            >
+              Engineering
+            </button>
+          </div>
+
+          <div class="folio-stage">
+            <article class="folio-panel" id="folio-panel-1" role="tabpanel" aria-labelledby="folio-tab-1">
+              <div class="folio-artwork" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none">
+                  <rect x="20" y="20" width="280" height="140" rx="4" stroke="#C8BFAE" stroke-opacity="0.35" />
+                  <circle cx="115" cy="90" r="52" stroke="#D47B50" stroke-width="1.5" />
+                  <circle cx="175" cy="90" r="52" stroke="#F3EFE5" stroke-opacity="0.55" stroke-width="1.2" />
+                  <path d="M40 132C96 58 214 128 280 48" stroke="#D47B50" stroke-width="1.6" stroke-dasharray="4 4" />
+                </svg>
+              </div>
+              <p class="folio-caption">
+                Interactive flagships, editorial narratives, and tactile micro-interactions paced for human attention.
+              </p>
+            </article>
+
+            <article class="folio-panel" id="folio-panel-2" role="tabpanel" aria-labelledby="folio-tab-2" hidden>
+              <div class="folio-artwork" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none">
+                  <line x1="40" y1="36" x2="280" y2="36" stroke="#C8BFAE" stroke-opacity="0.35" />
+                  <line x1="40" y1="144" x2="280" y2="144" stroke="#C8BFAE" stroke-opacity="0.35" />
+                  <rect x="56" y="52" width="76" height="76" stroke="#F3EFE5" stroke-opacity="0.7" stroke-width="1.4" />
+                  <circle cx="212" cy="90" r="38" fill="#D47B50" fill-opacity="0.22" stroke="#D47B50" stroke-width="1.6" />
+                  <line x1="156" y1="52" x2="156" y2="128" stroke="#D47B50" stroke-width="1.5" />
+                </svg>
+              </div>
+              <p class="folio-caption">
+                Typographic voice, colour restraint, and modular design systems built to stay timeless across mediums.
+              </p>
+            </article>
+
+            <article class="folio-panel" id="folio-panel-3" role="tabpanel" aria-labelledby="folio-tab-3" hidden>
+              <div class="folio-artwork" aria-hidden="true">
+                <svg viewBox="0 0 320 180" fill="none">
+                  <path d="M36 90H284" stroke="#C8BFAE" stroke-opacity="0.3" />
+                  <path d="M44 90Q88 30 132 90T220 90T276 90" stroke="#D47B50" stroke-width="1.8" />
+                  <path d="M44 90Q88 145 132 90T220 90T276 90" stroke="#F3EFE5" stroke-opacity="0.55" stroke-width="1.2" />
+                  <circle cx="132" cy="90" r="4" fill="#F3EFE5" />
+                  <circle cx="220" cy="90" r="4" fill="#D47B50" />
+                </svg>
+              </div>
+              <p class="folio-caption">
+                Accessible, standards-first frontend craft engineered for crisp frame rates, longevity, and zero bloat.
+              </p>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Studio Philosophy Section -->
+    <section class="studio section" id="studio" tabindex="-1" aria-labelledby="studio-heading">
+      <div class="container studio-layout">
+        <div class="studio-lead reveal-on-scroll">
+          <p class="section-kicker">01 — The Studio</p>
+          <h2 id="studio-heading" class="section-title">Where quiet editorial clarity meets modern technology.</h2>
+        </div>
+
+        <div class="studio-body reveal-on-scroll">
+          <p class="lead-paragraph">
+            We believe the finest digital products feel effortless rather than loud. AUREL partners closely with founders, cultural spaces, and product teams to shape work with enduring typographic poise and technical rigor.
+          </p>
+          <p>
+            Instead of separating brand direction from engineering, our designers and creative developers collaborate inside a single room—treating typography, rhythm, accessibility, and motion as one continuous medium.
+          </p>
+
+          <dl class="studio-ledger" aria-label="Studio profile">
+            <div class="ledger-item">
+              <dt>Practice</dt>
+              <dd>Zurich &amp; Remote</dd>
+            </div>
+            <div class="ledger-item">
+              <dt>Disciplines</dt>
+              <dd>Design, Identity &amp; Web</dd>
+            </div>
+            <div class="ledger-item">
+              <dt>Capacity</dt>
+              <dd>Four Commissions / Year</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section (Forest Green Editorial Band) -->
+    <section class="services section" id="services" tabindex="-1" aria-labelledby="services-heading">
+      <div class="container">
+        <header class="section-header reveal-on-scroll">
+          <p class="section-kicker section-kicker--light">02 — Capabilities</p>
+          <h2 id="services-heading" class="section-title">Three focused disciplines, practiced in depth.</h2>
+        </header>
+
+        <ol class="service-list">
+          <li class="service-row reveal-on-scroll">
+            <span class="service-num" aria-hidden="true">01</span>
+            <div class="service-main">
+              <h3>Digital Experiences</h3>
+              <p>
+                Bespoke flagships, interactive storytelling, and product launches designed around clear visual hierarchy, tactile pacing, and memorable editorial rhythm.
+              </p>
+            </div>
+            <ul class="service-scope" aria-label="Digital Experiences deliverables">
+              <li>Editorial Web Flagships</li>
+              <li>Interactive Narratives</li>
+              <li>Art Direction &amp; Motion</li>
+            </ul>
+          </li>
+
+          <li class="service-row reveal-on-scroll">
+            <span class="service-num" aria-hidden="true">02</span>
+            <div class="service-main">
+              <h3>Brand Identity</h3>
+              <p>
+                Distinctive visual identities, typographic systems, and living design languages crafted to translate seamlessly from print monographs to screen interfaces.
+              </p>
+            </div>
+            <ul class="service-scope" aria-label="Brand Identity deliverables">
+              <li>Visual Identity Systems</li>
+              <li>Typographic Direction</li>
+              <li>Design Token Libraries</li>
+            </ul>
+          </li>
+
+          <li class="service-row reveal-on-scroll">
+            <span class="service-num" aria-hidden="true">03</span>
+            <div class="service-main">
+              <h3>Creative Development</h3>
+              <p>
+                Resilient, accessible frontend engineering built on semantic HTML, modern CSS architecture, and bespoke motion—performant on every viewport.
+              </p>
+            </div>
+            <ul class="service-scope" aria-label="Creative Development deliverables">
+              <li>Semantic Frontend Craft</li>
+              <li>Scroll &amp; Gesture Systems</li>
+              <li>WCAG AA Accessibility</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Selected Work Section -->
+    <section class="work section" id="work" tabindex="-1" aria-labelledby="work-heading">
+      <div class="container">
+        <header class="section-header work-header reveal-on-scroll">
+          <div>
+            <p class="section-kicker">03 — Selected Work</p>
+            <h2 id="work-heading" class="section-title">Recent studio commissions.</h2>
+          </div>
+          <p class="section-subtitle">
+            Three fictional commissions illustrating how AUREL pairs art direction with precision frontend engineering.
+          </p>
+        </header>
+
+        <div class="work-grid">
+          <!-- Featured Project Spread -->
+          <article class="project-card project-card--featured reveal-on-scroll">
+            <div class="project-visual project-visual--kanso" aria-hidden="true">
+              <svg viewBox="0 0 560 320" fill="none">
+                <rect x="36" y="34" width="488" height="252" stroke="#C8BFAE" stroke-opacity="0.35" />
+                <line x1="210" y1="34" x2="210" y2="286" stroke="#C8BFAE" stroke-opacity="0.3" />
+                <line x1="36" y1="196" x2="524" y2="196" stroke="#C8BFAE" stroke-opacity="0.3" />
+                <rect x="74" y="72" width="98" height="90" stroke="#F3EFE5" stroke-width="1.5" />
+                <circle cx="366" cy="116" r="56" stroke="#D47B50" stroke-width="1.8" />
+                <path d="M276 244H462" stroke="#D47B50" stroke-width="1.5" />
+                <rect x="276" y="218" width="48" height="12" fill="#F3EFE5" fill-opacity="0.7" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>01 / Spatial Archive</span>
+                <span>Digital Experience &amp; Engineering</span>
+              </div>
+              <h3>Kanso Architectural Monograph</h3>
+              <p>
+                An interactive digital archive for a Kyoto-inspired studio, pairing high-density architectural drawings with calm typographic pacing and keyboard-navigable folio spreads.
+              </p>
+              <button class="project-link" type="button" data-dialog="project-kanso-dialog">
+                Read Case Notes
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Second Project -->
+          <article class="project-card reveal-on-scroll">
+            <div class="project-visual project-visual--vespera" aria-hidden="true">
+              <svg viewBox="0 0 420 260" fill="none">
+                <circle cx="210" cy="130" r="78" stroke="#183C35" stroke-width="1.5" />
+                <ellipse cx="210" cy="130" rx="36" ry="78" stroke="#D47B50" stroke-width="1.5" />
+                <line x1="112" y1="130" x2="308" y2="130" stroke="#183C35" stroke-opacity="0.45" />
+                <circle cx="210" cy="130" r="8" fill="#D47B50" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>02 / Sensory Commerce</span>
+                <span>Brand Identity &amp; Web</span>
+              </div>
+              <h3>Vespera Botanicals</h3>
+              <p>
+                Warm tactile packaging direction and a frictionless editorial storefront celebrating small-batch Mediterranean distillations.
+              </p>
+              <button class="project-link" type="button" data-dialog="project-vespera-dialog">
+                Read Case Notes
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+
+          <!-- Third Project -->
+          <article class="project-card reveal-on-scroll">
+            <div class="project-visual project-visual--solstice" aria-hidden="true">
+              <svg viewBox="0 0 420 260" fill="none">
+                <path d="M52 130C96 42 152 42 196 130C240 218 296 218 368 130" stroke="#F3EFE5" stroke-width="1.8" />
+                <path d="M52 156C106 86 164 86 214 156C264 226 318 190 368 118" stroke="#D47B50" stroke-width="1.5" stroke-dasharray="5 5" />
+                <circle cx="196" cy="130" r="5" fill="#D47B50" />
+              </svg>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span>03 / Cultural Festival</span>
+                <span>Identity &amp; Creative Dev</span>
+              </div>
+              <h3>Solstice Sound Lab</h3>
+              <p>
+                A responsive acoustic programme and generative visual identity built for an annual electronic music and spatial audio residency.
+              </p>
+              <button class="project-link" type="button" data-dialog="project-solstice-dialog">
+                Read Case Notes
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Creative Approach Section (Interactive Process Explorer) -->
+    <section class="approach section" id="approach" tabindex="-1" aria-labelledby="approach-heading">
+      <div class="container approach-layout">
+        <div class="approach-content reveal-on-scroll">
+          <p class="section-kicker">04 — Approach</p>
+          <h2 id="approach-heading" class="section-title">Deliberate process, from first sketch to launch.</h2>
+          <p class="section-subtitle">
+            Every engagement moves through three unhurried phases designed to protect clarity and craft.
+          </p>
+
+          <div class="stage-list" role="tablist" aria-label="AUREL creative process stages">
+            <button
+              class="stage-trigger"
+              type="button"
+              role="tab"
+              id="stage-tab-1"
+              aria-selected="true"
+              aria-controls="stage-panel-1"
+            >
+              <span class="stage-number">01</span>
+              <span class="stage-text">
+                <strong>Frame &amp; Distill</strong>
+                <span>Clarify voice, audience, and editorial structure before pixels.</span>
+              </span>
+            </button>
+
+            <button
+              class="stage-trigger"
+              type="button"
+              role="tab"
+              id="stage-tab-2"
+              aria-selected="false"
+              aria-controls="stage-panel-2"
+            >
+              <span class="stage-number">02</span>
+              <span class="stage-text">
+                <strong>Direct &amp; Prototype</strong>
+                <span>Explore typography, colour rhythm, and real browser motion early.</span>
+              </span>
+            </button>
+
+            <button
+              class="stage-trigger"
+              type="button"
+              role="tab"
+              id="stage-tab-3"
+              aria-selected="false"
+              aria-controls="stage-panel-3"
+            >
+              <span class="stage-number">03</span>
+              <span class="stage-text">
+                <strong>Refine &amp; Engineer</strong>
+                <span>Ship clean, accessible code built for speed and longevity.</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <div class="approach-detail reveal-on-scroll">
+          <article class="stage-panel" id="stage-panel-1" role="tabpanel" aria-labelledby="stage-tab-1">
+            <span class="panel-pill">Phase 01 — Framing</span>
+            <h3>Editorial &amp; Architectural Foundation</h3>
+            <p>
+              We begin with focused stakeholder conversations and content audits—distilling what makes your story distinct and establishing an intentional information hierarchy before visual exploration begins.
+            </p>
+            <ul class="spec-list">
+              <li><span>Cadence</span><strong>Weeks 1 – 2</strong></li>
+              <li><span>Focus</span><strong>Narrative &amp; Structure</strong></li>
+              <li><span>Outcome</span><strong>Creative Direction Brief</strong></li>
+            </ul>
+          </article>
+
+          <article class="stage-panel" id="stage-panel-2" role="tabpanel" aria-labelledby="stage-tab-2" hidden>
+            <span class="panel-pill">Phase 02 — Art Direction</span>
+            <h3>Live Browser Prototyping</h3>
+            <p>
+              Rather than judging static slide decks alone, we test typographic scale, spacing, and subtle transitions directly in the browser so every interaction feels natural across devices.
+            </p>
+            <ul class="spec-list">
+              <li><span>Cadence</span><strong>Weeks 3 – 5</strong></li>
+              <li><span>Focus</span><strong>Design System &amp; Motion</strong></li>
+              <li><span>Outcome</span><strong>Interactive Folio &amp; Tokens</strong></li>
+            </ul>
+          </article>
+
+          <article class="stage-panel" id="stage-panel-3" role="tabpanel" aria-labelledby="stage-tab-3" hidden>
+            <span class="panel-pill">Phase 03 — Craft</span>
+            <h3>Standards-First Production</h3>
+            <p>
+              We translate art direction into semantic HTML, layered CSS, and lean JavaScript—auditing keyboard flows, screen-reader semantics, and fluid responsiveness across every breakpoint.
+            </p>
+            <ul class="spec-list">
+              <li><span>Cadence</span><strong>Weeks 6 – 8</strong></li>
+              <li><span>Focus</span><strong>Performance &amp; A11y</strong></li>
+              <li><span>Outcome</span><strong>Production Launch &amp; Handoff</strong></li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section (Illustrative Perspectives) -->
+    <section class="testimonials section" id="testimonials" tabindex="-1" aria-labelledby="testimonials-heading">
+      <div class="container">
+        <header class="section-header reveal-on-scroll">
+          <p class="section-kicker">05 — Client Perspectives</p>
+          <h2 id="testimonials-heading" class="section-title">Words from collaborators.</h2>
+          <p class="section-subtitle">
+            Illustrative reflections from fictional studio commissions representing the partnerships we build.
+          </p>
+        </header>
+
+        <div class="testimonial-grid">
+          <figure class="testimonial-card testimonial-card--featured reveal-on-scroll">
+            <blockquote class="testimonial-quote">
+              <p>
+                &ldquo;AUREL gave our architectural archive the stillness of a printed monograph while making every drawing respond effortlessly on mobile and desktop.&rdquo;
+              </p>
+            </blockquote>
+            <figcaption class="testimonial-author">
+              <span class="author-monogram" aria-hidden="true">KT</span>
+              <div>
+                <strong>Kenji Takahashi</strong>
+                <span>Principal Architect, Kanso Studio (Illustrative)</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card reveal-on-scroll">
+            <blockquote class="testimonial-quote">
+              <p>
+                &ldquo;They pushed us away from decorative noise toward warm typography and tactile restraint—transforming how visitors experience our botanical line.&rdquo;
+              </p>
+            </blockquote>
+            <figcaption class="testimonial-author">
+              <span class="author-monogram" aria-hidden="true">CM</span>
+              <div>
+                <strong>Clara Moreau</strong>
+                <span>Founder, Vespera Botanicals (Illustrative)</span>
+              </div>
+            </figcaption>
+          </figure>
+
+          <figure class="testimonial-card reveal-on-scroll">
+            <blockquote class="testimonial-quote">
+              <p>
+                &ldquo;Rarely does a studio care as deeply about keyboard accessibility and clean CSS architecture as it does about serif kerning.&rdquo;
+              </p>
+            </blockquote>
+            <figcaption class="testimonial-author">
+              <span class="author-monogram" aria-hidden="true">HL</span>
+              <div>
+                <strong>Henrik Lindqvist</strong>
+                <span>Curator, Solstice Sound Lab (Illustrative)</span>
+              </div>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact" tabindex="-1" aria-labelledby="contact-heading">
+      <div class="container contact-layout">
+        <div class="contact-info reveal-on-scroll">
+          <p class="section-kicker">06 — Inquiries</p>
+          <h2 id="contact-heading" class="section-title">Begin a thoughtful collaboration.</h2>
+          <p class="section-subtitle">
+            We are currently welcoming select commissions for Q2 and Q3. Share a brief note on what you are building and our directors will reply within two business days.
+          </p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Studio Desk</dt>
+              <dd>Zurich &amp; Remote Collaborations</dd>
+            </div>
+            <div>
+              <dt>Direct Correspondence</dt>
+              <dd><a href="mailto:hello@aurel.studio">hello@aurel.studio</a></dd>
+            </div>
+          </dl>
+
+          <div class="faq-block">
+            <h3 class="faq-heading">Before you write</h3>
+            <details name="aurel-faq" open>
+              <summary>What types of engagements does AUREL take on?</summary>
+              <p>We focus on bespoke web flagships, cohesive brand identity systems, and creative frontend engineering—typically spanning six to ten weeks.</p>
+            </details>
+            <details name="aurel-faq">
+              <summary>Do you collaborate with in-house engineering teams?</summary>
+              <p>Yes. We frequently partner alongside internal product and brand teams to establish design tokens, accessible components, and editorial standards.</p>
+            </details>
+          </div>
+        </div>
+
+        <div class="contact-card reveal-on-scroll">
+          <form class="contact-form" id="contact-form" novalidate aria-labelledby="form-heading">
+            <h3 id="form-heading" class="form-title">Commission Inquiry</h3>
+
+            <div class="form-field">
+              <label for="full-name">Your name <span class="req" aria-hidden="true">*</span></label>
+              <input
+                type="text"
+                id="full-name"
+                name="fullName"
+                autocomplete="name"
+                required
+                minlength="2"
+                placeholder="Elena Vance"
+                data-error="full-name-error"
+              >
+              <div id="full-name-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please enter your name (at least 2 characters).
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="work-email">Email address <span class="req" aria-hidden="true">*</span></label>
+              <span id="email-hint" class="field-hint">Format: you@organization.com</span>
+              <input
+                type="email"
+                id="work-email"
+                name="email"
+                autocomplete="email"
+                autocorrect="off"
+                autocapitalize="none"
+                spellcheck="false"
+                required
+                placeholder="elena@studio.org"
+                aria-describedby="email-hint"
+                data-error="work-email-error"
+              >
+              <div id="work-email-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Enter a valid email address in the format you@organization.com.
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="inquiry-type">Discipline of interest <span class="req" aria-hidden="true">*</span></label>
+              <select id="inquiry-type" name="inquiryType" required data-error="inquiry-type-error">
+                <option value="experience">Digital Experience</option>
+                <option value="identity">Brand Identity</option>
+                <option value="development">Creative Development</option>
+                <option value="partnership">Full Studio Partnership</option>
+              </select>
+              <div id="inquiry-type-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please select a discipline of interest.
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="workload-notes">Project note <span class="req" aria-hidden="true">*</span></label>
+              <textarea
+                id="workload-notes"
+                name="notes"
+                rows="4"
+                required
+                minlength="10"
+                placeholder="Share a little about your project, timeline, and ambitions..."
+                data-error="workload-notes-error"
+              ></textarea>
+              <div id="workload-notes-error" class="error-msg">
+                <span role="img" aria-label="Error">!</span> Please include a short project note (at least 10 characters).
+              </div>
+            </div>
+
+            <button class="btn btn--primary btn--full" type="submit" id="submit-btn">
+              Send Inquiry
+            </button>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Editorial Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="site-logo site-logo--footer" href="#hero" aria-label="AUREL back to top">
+          <svg class="logo-mark" width="24" height="24" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <circle cx="14" cy="14" r="12.25" stroke="currentColor" stroke-width="1.5" />
+            <path d="M9.5 20L14 7.5L18.5 20" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="10.8" y1="16.2" x2="17.2" y2="16.2" stroke="#D47B50" stroke-width="1.6" stroke-linecap="round" />
+          </svg>
+          <span class="logo-text">AUREL</span>
+        </a>
+        <p class="footer-tagline">
+          Digital experiences, thoughtfully crafted. A creative technology studio uniting design and modern engineering.
+        </p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Studio navigation">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#studio">The Studio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#work">Selected Work</a></li>
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-nav" aria-label="Studio notes">
+        <h4>Studio Notes</h4>
+        <ul>
+          <li><button class="footer-link-btn" type="button" data-dialog="ethos-dialog">Studio Ethos</button></li>
+          <li><button class="footer-link-btn" type="button" data-dialog="accessibility-dialog">Accessibility Standard</button></li>
+          <li><a href="#hero">Return to Top</a></li>
+        </ul>
+      </nav>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> AUREL Creative Technology Studio.</p>
+      <p class="footer-colophon">Set in DM Serif Display &amp; DM Sans</p>
+    </div>
+  </footer>
+
+  <!-- Native Modal Dialogs for Case Notes & Studio Info -->
+  <dialog class="info-dialog" id="project-kanso-dialog" aria-labelledby="kanso-dialog-title" closedby="any">
+    <div class="dialog-inner">
+      <header class="dialog-header">
+        <h2 id="kanso-dialog-title">Kanso Architectural Monograph</h2>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close Kanso case notes">&times;</button>
+      </header>
+      <p>
+        Created as a fictional cultural archive commission, Kanso pairs generous Warm Ivory spreads with precision keyboard navigation and responsive elevation diagrams.
+      </p>
+      <ul>
+        <li>Custom typographic grid inspired by Japanese architectural folios</li>
+        <li>Accessible drawing index with instant breakpoint reflow</li>
+        <li>Zero layout shift across mobile and desktop viewports</li>
+      </ul>
+      <form method="dialog">
+        <button class="btn btn--primary" type="submit">Close Notes</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="info-dialog" id="project-vespera-dialog" aria-labelledby="vespera-dialog-title" closedby="any">
+    <div class="dialog-inner">
+      <header class="dialog-header">
+        <h2 id="vespera-dialog-title">Vespera Botanicals</h2>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close Vespera case notes">&times;</button>
+      </header>
+      <p>
+        A tactile identity and digital storefront concept pairing botanical line geometry with unhurried editorial storytelling and accessible form controls.
+      </p>
+      <ul>
+        <li>Bespoke terracotta and forest green visual language</li>
+        <li>Editorial product notes prioritizing clarity over urgency</li>
+      </ul>
+      <form method="dialog">
+        <button class="btn btn--primary" type="submit">Close Notes</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="info-dialog" id="project-solstice-dialog" aria-labelledby="solstice-dialog-title" closedby="any">
+    <div class="dialog-inner">
+      <header class="dialog-header">
+        <h2 id="solstice-dialog-title">Solstice Sound Lab</h2>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close Solstice case notes">&times;</button>
+      </header>
+      <p>
+        Designed as an illustrative festival identity, Solstice balances expressive harmonic wave visuals with high-contrast programme schedules and reduced-motion respect.
+      </p>
+      <ul>
+        <li>Fluid typography scaling cleanly across handheld and stage displays</li>
+        <li>Motion-safe CSS transitions honoring user preferences</li>
+      </ul>
+      <form method="dialog">
+        <button class="btn btn--primary" type="submit">Close Notes</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="info-dialog" id="ethos-dialog" aria-labelledby="ethos-dialog-title" closedby="any">
+    <div class="dialog-inner">
+      <header class="dialog-header">
+        <h2 id="ethos-dialog-title">Studio Ethos</h2>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close Studio Ethos dialog">&times;</button>
+      </header>
+      <p>
+        AUREL takes on a small number of commissions each year so every project receives direct senior attention across art direction, typography, and frontend engineering.
+      </p>
+      <form method="dialog">
+        <button class="btn btn--primary" type="submit">Close</button>
+      </form>
+    </div>
+  </dialog>
+
+  <dialog class="info-dialog" id="accessibility-dialog" aria-labelledby="accessibility-dialog-title" closedby="any">
+    <div class="dialog-inner">
+      <header class="dialog-header">
+        <h2 id="accessibility-dialog-title">Accessibility Standard</h2>
+        <button class="dialog-close" type="button" data-close-dialog aria-label="Close Accessibility Standard dialog">&times;</button>
+      </header>
+      <p>
+        Every AUREL build is crafted with semantic landmarks, WCAG AA colour contrast, visible focus indicators, keyboard-operable controls, and `prefers-reduced-motion` support.
+      </p>
+      <form method="dialog">
+        <button class="btn btn--primary" type="submit">Close</button>
+      </form>
+    </div>
+  </dialog>
+</body>
+</html>
