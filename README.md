@@ -3,11 +3,12 @@
 An art-directed, responsive landing page for **AUREL**, a creative technology studio combining digital experiences, thoughtful design, and modern web engineering—transformed from the Task 01 SkillCraft Technology foundation.
 
 **Tagline:** *Digital experiences, thoughtfully crafted.*
-
+--
 ## Live Demo
 
 [Visit AUREL](https://sct-wd-1.padmanabanm002.workers.dev)
 
+--
 ## Design System
 
 - **Colours**
