@@ -8,7 +8,6 @@ An art-directed, responsive landing page for **AUREL**, a creative technology st
 
 [Visit AUREL](https://sct-wd-1.padmanabanm002.workers.dev)
 
---
 ## Design System
 
 - **Colours**
